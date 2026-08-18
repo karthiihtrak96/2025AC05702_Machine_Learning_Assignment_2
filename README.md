@@ -4,7 +4,7 @@
 **Student ID:** 2025AC05702  
 **Course:** Machine Learning - Assignment 2  
 **GitHub Repository:** `https://github.com/karthiihtrak96/2025AC05702_Machine_Learning_Assignment_2`  
-**Live Streamlit Application:** `https://2025ac05702-ml-assignment-2.streamlit.app`
+**Live Streamlit Application:** `https://2025ac05702-machine-learning-a2.streamlit.app/`
 
 > This repository contains an original, reproducible implementation of the five classification models explicitly listed in the assignment brief. The application is for educational demonstration only and is not a medical device.
 
@@ -108,7 +108,7 @@ Random Forest has the highest AUC, but Logistic Regression gives the strongest o
 
 ## Streamlit application
 
-**Live app:** `https://2025ac05702-ml-assignment-2.streamlit.app`
+**Live app:** `https://2025ac05702-machine-learning-a2.streamlit.app/`
 
 The application includes all four marked requirements:
 
