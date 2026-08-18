@@ -1,0 +1,65 @@
+{
+  "student_id": "2025AC05702",
+  "dataset_name": "Breast Cancer Wisconsin (Diagnostic)",
+  "feature_names": [
+    "mean_radius",
+    "mean_texture",
+    "mean_perimeter",
+    "mean_area",
+    "mean_smoothness",
+    "mean_compactness",
+    "mean_concavity",
+    "mean_concave_points",
+    "mean_symmetry",
+    "mean_fractal_dimension",
+    "radius_error",
+    "texture_error",
+    "perimeter_error",
+    "area_error",
+    "smoothness_error",
+    "compactness_error",
+    "concavity_error",
+    "concave_points_error",
+    "symmetry_error",
+    "fractal_dimension_error",
+    "worst_radius",
+    "worst_texture",
+    "worst_perimeter",
+    "worst_area",
+    "worst_smoothness",
+    "worst_compactness",
+    "worst_concavity",
+    "worst_concave_points",
+    "worst_symmetry",
+    "worst_fractal_dimension"
+  ],
+  "target_column": "diagnosis",
+  "positive_label": 1,
+  "class_labels": {
+    "0": "Benign",
+    "1": "Malignant"
+  },
+  "model_files": {
+    "Logistic Regression": "logistic_regression.joblib",
+    "Decision Tree": "decision_tree.joblib",
+    "K-Nearest Neighbors": "knn.joblib",
+    "Gaussian Naive Bayes": "gaussian_naive_bayes.joblib",
+    "Random Forest (Ensemble)": "random_forest.joblib"
+  },
+  "model_order": [
+    "Logistic Regression",
+    "Decision Tree",
+    "K-Nearest Neighbors",
+    "Gaussian Naive Bayes",
+    "Random Forest (Ensemble)"
+  ],
+  "training": {
+    "random_state": 5702,
+    "train_instances": 455,
+    "test_instances": 114,
+    "python_version": "3.13.5",
+    "scikit_learn_version": "1.8.0",
+    "pandas_version": "2.2.3",
+    "numpy_version": "2.3.5"
+  }
+}
